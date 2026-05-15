@@ -1,0 +1,58 @@
+{
+  "title": "Building AI Product Sense: A Weekly Ritual for Understanding Model Behavior and Failure Modes",
+  "source_type": "article",
+  "summary": "This article by Dr. Marily Nika, an AI PM veteran from Google and Meta, introduces a systematic approach to developing AI product sense through weekly hands-on rituals. The core premise is that AI product sense—understanding what models can do, where they fail, and how to build reliable products within those constraints—is becoming the fundamental skill for product managers. Meta has even introduced a new 'Product Sense with AI' interview specifically to evaluate this capability. The article outlines a three-step framework: (1) Map failure modes and intended behavior, (2) Define minimum viable quality (MVQ), and (3) Design guardrails where behavior breaks. The author emphasizes that the hardest challenges in AI product development emerge when real users bring messy inputs, unclear intent, and zero patience. Through two specific 15-minute weekly rituals—testing models with obviously wrong requests and ambiguous prompts—PMs can proactively discover failure modes before users do. The first ritual involves feeding chaotic data (like Slack threads) to models and observing how they 'confidently invent structure' when confronted with mess. By comparing hallucinated outputs with constrained, accurate outputs, PMs learn what guardrails and context models need. The second ritual tests semantic fragility by asking models to perform ambiguous tasks, revealing where technical understanding diverges from user intent. This systematic practice builds muscle memory for predicting model behavior under different conditions and understanding the difference between product problems and model limitations.",
+  "key_concepts": [
+    "AI product sense",
+    "failure modes",
+    "hallucination",
+    "semantic fragility",
+    "minimum viable quality (MVQ)",
+    "guardrails",
+    "model behavior prediction",
+    "probabilistic systems",
+    "prompt engineering",
+    "product requirements",
+    "trust in AI",
+    "model limitations",
+    "context engineering",
+    "ambiguity handling",
+    "user intent",
+    "retrieval augmented generation",
+    "conversational AI",
+    "on-device assistants",
+    "product quality metrics"
+  ],
+  "category_hint": "methods",
+  "key_quotes": [
+    "AI product sense—understanding what a model can do and where it fails, and working within those constraints to build a product that people love—is becoming the new core skill of product management",
+    "Meta recently added a new PM interview, the first major change to its PM loop in over five years. It's called 'Product Sense with AI'",
+    "When confronted with mess, they confidently invent structure",
+    "The uncomfortable truth is that the hardest part of AI product development comes when real users arrive with messy inputs, unclear intent, and zero patience",
+    "Ambiguity is kryptonite for probabilistic systems because if a model doesn't fully understand the user's intent, it fills the gaps with its best guess",
+    "The work expands from 'Is this a good product idea?' to 'How will this product behave in the real world?'"
+  ],
+  "companies_mentioned": [
+    "Meta",
+    "Google",
+    "Stripe",
+    "NotebookLM"
+  ],
+  "tags": [
+    "ai_product_sense",
+    "failure_modes",
+    "model_testing",
+    "interview_prep",
+    "product_quality",
+    "hallucination_prevention",
+    "weekly_rituals",
+    "hands_on_practice",
+    "meta_interview",
+    "guardrail_design",
+    "ambiguity_handling",
+    "pm_skillset",
+    "trust_building",
+    "model_behavior"
+  ],
+  "_source_file": "ai_product_sense.extracted.txt"
+}

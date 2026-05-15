@@ -1,0 +1,61 @@
+{
+  "title": "Three Years of ChatGPT: A Retrospective (2022-2025)",
+  "source_type": "article",
+  "summary": "This comprehensive retrospective examines ChatGPT's evolution from its November 30, 2022 launch to late 2025, tracking its transformation from a novel tech demo into a global phenomenon. The article chronicles ChatGPT's explosive growth—reaching 1 million users in five days and 100 million monthly users by January 2023, becoming the fastest-growing consumer app in history. It explores the AI's profound impact across multiple domains: education (where initial bans gave way to pragmatic integration), pop culture (becoming shorthand for AI itself), accessibility (empowering users with disabilities through voice/vision features), and misinformation challenges (including the infamous case of a lawyer submitting AI-generated fake legal citations). The piece examines the philosophical debates ChatGPT sparked about intelligence, creativity, and ethics, while documenting the shift from viewing AI as a threat to recognizing it as a tool requiring human guidance. Key societal changes include educational adaptation (88% of teachers by 2024-2025 viewing ChatGPT positively when used properly), democratization of information access (especially in low/middle-income countries), and narrowing gender gaps in usage (52% female by 2025). The retrospective highlights both concerns—hallucinations, academic integrity, content authenticity—and benefits—accessibility improvements, 24/7 availability, multilingual support, and assistance for neurodivergent individuals.",
+  "key_concepts": [
+    "ChatGPT",
+    "GPT-4",
+    "Large Language Models",
+    "AI hallucinations",
+    "Generative AI",
+    "AI detection tools",
+    "GPTZero",
+    "AI accessibility",
+    "Voice-to-text",
+    "Text-to-voice",
+    "Vision models",
+    "GPT-4 Vision",
+    "AI ethics",
+    "Misinformation",
+    "Content moderation",
+    "Multimodal AI",
+    "AI democratization",
+    "User growth metrics",
+    "AI adoption rates"
+  ],
+  "category_hint": "products",
+  "key_quotes": [
+    "Within five days of launch, over one million users had signed up to chat with the AI – a growth rate 30 times faster than Instagram's and 6 times faster than TikTok's at their start",
+    "By January 2023, it hit 100 million monthly users, making ChatGPT the fastest-growing consumer app in history",
+    "89% of students admitted to using ChatGPT for homework",
+    "A New York lawyer used ChatGPT to write a legal brief, not realizing the bot had invented six fake court cases complete with names, docket numbers, and bogus quotations. A judge sanctioned the attorneys with a $5,000 fine",
+    "By mid-2025, usage data showed ChatGPT adoption growing fastest in low- and middle-income countries",
+    "By 2025 ChatGPT's user base was roughly 52% female",
+    "Surveys in 2024–2025 found many teachers (even up to 88% in one poll) felt ChatGPT ultimately had a positive impact on learning, when used properly"
+  ],
+  "companies_mentioned": [
+    "OpenAI",
+    "Instagram",
+    "TikTok",
+    "Be My Eyes",
+    "Scientific American",
+    "South Park"
+  ],
+  "tags": [
+    "ChatGPT",
+    "product_evolution",
+    "user_adoption",
+    "education_impact",
+    "accessibility",
+    "AI_ethics",
+    "hallucinations",
+    "misinformation",
+    "legal_cases",
+    "pop_culture",
+    "growth_metrics",
+    "societal_impact",
+    "multimodal_AI",
+    "democratization"
+  ],
+  "_source_file": "chatgpt_2022_2025.extracted.txt"
+}

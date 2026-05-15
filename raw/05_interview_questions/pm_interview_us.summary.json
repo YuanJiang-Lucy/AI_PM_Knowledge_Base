@@ -1,0 +1,57 @@
+{
+  "title": "The 11 Types of Product Manager Interview Questions and Answer Frameworks",
+  "source_type": "article",
+  "summary": "This comprehensive guide breaks down product manager interviews into 11 distinct question categories, providing frameworks and example answers for each. The article was created by Tom Parry with input from FAANG PM coaches and covers the complete spectrum of PM interviews: generic/fit questions, behavioral questions, product design, product improvement, favorite product discussions, metric definition and analysis, product strategy, estimation, prioritization, and technical questions. Each category includes real questions asked at top tech companies like Google, Meta, and Amazon, along with structured answer frameworks. The guide emphasizes the SPSIL framework (Situation-Problem-Solution-Impact-Lessons) for behavioral questions, which the authors present as superior to STAR. For product design questions, a systematic approach is recommended: start with business goals, perform user segmentation, identify user problems, and develop solutions. The article stresses that even seemingly simple generic questions require structured, compelling answers at top companies. It provides specific examples like 'Design a fitness app for Meta' and 'Tell me about a time you dealt with conflict' with detailed answer frameworks. The content is positioned as preparation material for candidates interviewing at FAANG and other top-tier tech companies, with a focus on demonstrating clear thinking, data-driven decision-making, and structured communication.",
+  "key_concepts": [
+    "SPSIL framework",
+    "STAR method",
+    "Product sense interview",
+    "Behavioral interviews",
+    "Product design questions",
+    "Metric definition",
+    "Root cause analysis",
+    "Product strategy",
+    "Estimation questions",
+    "Prioritization frameworks",
+    "User segmentation",
+    "Data-driven decision making",
+    "Product improvement methodology",
+    "Technical depth questions",
+    "Cultural fit assessment"
+  ],
+  "category_hint": "interview",
+  "key_quotes": [
+    "Product manager interview questions are tough. They're often complex and ambiguous, and if you're interviewing at a top company, the bar will be high.",
+    "Interviewers at top companies will expect structured, compelling answers that demonstrate strong motivation and clear thinking.",
+    "When people use opinions, hunches, and emotions to make decisions, disagreements occur, and they tend to feel more personal. But when the decision-making process is data-driven, there is less room for subjective opinion.",
+    "You'll probably be asked more behavioral questions than any other type, so it's worth preparing your 'stories' thoroughly.",
+    "Product design questions are often part of a 'product sense' interview round, as it is known at companies such as Meta, Lyft, Stripe, and others (Google has a 'product insight' round)."
+  ],
+  "companies_mentioned": [
+    "Meta",
+    "Google",
+    "Amazon",
+    "Facebook",
+    "Lyft",
+    "Stripe",
+    "Instagram",
+    "YouTube",
+    "TikTok",
+    "Uber",
+    "Glassdoor"
+  ],
+  "tags": [
+    "PM interviews",
+    "FAANG",
+    "interview preparation",
+    "behavioral questions",
+    "product design",
+    "answer frameworks",
+    "SPSIL",
+    "product sense",
+    "interview questions",
+    "tech interviews",
+    "career preparation"
+  ],
+  "_source_file": "pm_interview_us.extracted.txt"
+}

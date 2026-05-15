@@ -1,0 +1,55 @@
+{
+  "title": "AI Product Manager Job Descriptions: TikTok, Google, and Tesla",
+  "source_type": "jd",
+  "summary": "This document contains three AI Product Manager job descriptions from leading tech companies. TikTok's Graduate AI PM role focuses on applying generative AI models (text, image, video) to advertising scenarios, managing AIGC commercialization products, and integrating AI capabilities into their Creative and Brand Innovation platform. The role emphasizes cross-functional coordination, data analysis, and staying current with industry trends. Google's PM I, AI/ML position centers on applying privacy-preserving ML techniques to Google Ads systems, working with scaled data to solve problems across advertising platforms. It requires experience taking AI/ML products from conception to launch and close collaboration with multiple cross-product teams. Tesla's Program Manager, AI Adoption role uniquely focuses on building and maintaining RAG-based AI agents for Megapack operations, supporting an internal desktop AI platform with 600+ users, and driving AI enablement programs for non-technical teams. All three roles require strong cross-functional collaboration, data analysis capabilities, and experience with AI/ML technologies, but differ in their specific focus areas: advertising and creative tools (TikTok), ads measurement and data systems (Google), and operational AI adoption and tooling (Tesla).",
+  "key_concepts": [
+    "AIGC (AI Generated Content)",
+    "RAG (Retrieval-Augmented Generation)",
+    "Generative AI models",
+    "Text/image/video generation",
+    "Machine learning",
+    "Privacy-preserving ML techniques",
+    "Product Requirements Documents (PRDs)",
+    "Cross-functional collaboration",
+    "AI agents",
+    "Product roadmap",
+    "0-to-1 product development",
+    "Data analysis",
+    "Model performance metrics",
+    "Business KPIs",
+    "AI enablement",
+    "Product commercialization"
+  ],
+  "category_hint": "careers",
+  "key_quotes": [
+    "TikTok is the creativity-powered, Al-fueled growth engine that turns discovery into measurable impact",
+    "Responsible for applying text, image, or video generation models in advertising scenarios, owning both model performance metrics and related business KPIs",
+    "1 year of experience taking technical products from conception to launch (e.g., ideation to execution, end-to-end, 0 to 1, etc.)",
+    "Experience developing or launching products or technologies within artificial intelligence or machine learning (AI/ML)",
+    "The US base salary range for this full-time position is $138,000-$198,000 + bonus + equity + benefits",
+    "The AI Product Analyst, Megapack Operations will own the building, maintenance, and adoption of AI-powered tools and agents",
+    "Support a shipped desktop AI platform (600+ users)"
+  ],
+  "companies_mentioned": [
+    "TikTok",
+    "Google",
+    "Tesla"
+  ],
+  "tags": [
+    "job_description",
+    "ai_product_manager",
+    "generative_ai",
+    "advertising_tech",
+    "machine_learning",
+    "RAG",
+    "cross_functional",
+    "product_management",
+    "0_to_1",
+    "graduate_role",
+    "mid_level",
+    "compensation",
+    "AI_adoption",
+    "product_roadmap"
+  ],
+  "_source_file": "AI PM JD.extracted.txt"
+}

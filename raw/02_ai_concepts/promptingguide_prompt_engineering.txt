@@ -1,0 +1,111 @@
+Source URL: https://www.promptingguide.ai/
+Author: DAIR.AI (Elvis Saravia et al.)
+Date: 2023–2024 (continuously updated)
+Topic: Prompt Engineering — techniques, best practices, and advanced methods
+
+────────────────────────────────────────────────────────────────────────────────
+
+# Prompt Engineering Guide
+
+## What is Prompt Engineering?
+
+Prompt engineering is the practice of designing and refining inputs to language models to obtain desired outputs. The quality of results depends on how much information you provide and how well-crafted the prompt is.
+
+A well-structured prompt incorporates:
+- Instructions or questions
+- Contextual information
+- Input data
+- Illustrative examples
+
+---
+
+## General Design Principles
+
+### Start Simple
+Begin with basic prompts and iteratively enhance. Break complex tasks into smaller subtasks.
+
+### Use Clear Instructions
+Use explicit commands: "Write," "Classify," "Summarize," "Translate," "Explain."
+- Place instructions at the beginning of the prompt
+- Use separators like "###" or "---" to distinguish instructions from context
+
+### Be Specific and Descriptive
+- "Use 2-3 sentences to explain the concept of prompt engineering to a high school student" outperforms vague instructions
+- Unnecessary information can harm performance — be relevant, not just detailed
+
+### Frame Positively (What TO Do)
+- Instead of "DO NOT ASK FOR INTERESTS" → describe what the agent should do
+- Positive framing produces better compliance than prohibition lists
+
+### Iterate and Experiment
+Test different keywords, contexts, and formats. Prompt engineering is inherently empirical.
+
+---
+
+## Core Techniques
+
+### Zero-Shot Prompting
+Direct requests without demonstrations. Works when the model has sufficient training knowledge about the task.
+
+Example: "Classify the sentiment of this text as positive, negative, or neutral."
+
+### Few-Shot Prompting
+Providing examples to guide model behavior via in-context learning.
+
+Key findings (Brown et al., 2020):
+- Label space and input text distribution in demonstrations both matter
+- Format consistency is critical — even randomized labels outperform unlabeled examples
+- Works well at sufficient model scale
+
+Limitations: Struggles with complex reasoning tasks (e.g., multi-step math)
+
+### Chain-of-Thought (CoT) Prompting
+Wei et al. (2022): Show intermediate reasoning steps to improve complex reasoning.
+
+**Standard CoT**: Provide examples that include reasoning chains
+- Math accuracy improvement example: 18% → 57% on benchmark tasks
+
+**Zero-Shot CoT**: Add "Let's think step by step" — no examples needed
+- Apple-counting example: incorrect answer (11) → correct answer (10) by tracing steps explicitly
+
+**Auto-CoT** (Zhang et al., 2022): Automated approach
+- Cluster questions → sample representatives → generate reasoning chains via Zero-Shot-CoT
+- Eliminates manual example creation
+
+### Self-Consistency
+Take votes from multiple sampled outputs → select most consistent answer
+- Boosts accuracy to ~74% on certain benchmarks vs. single-chain approaches
+
+### Tree of Thoughts (ToT)
+Explore multiple reasoning paths simultaneously as a search tree
+- Outperforms single-chain approaches for creative and complex tasks
+- Allows backtracking when a reasoning path fails
+
+### ReAct Pattern
+Alternate between **Reasoning steps** and **Acting** (tool use + environmental feedback)
+- Interleaves "Thought" → "Action" → "Observation" steps
+- Effective for tool-based and agentic tasks
+
+### Reflexion
+Agents improve through memory of prior failures — verbal reinforcement learning
+- Dynamic memory and self-correction without model weight updates
+
+---
+
+## Advanced Prompting Tools & Frameworks
+
+- **LangChain**: Python/JavaScript library for chaining sequences of prompts and LLM calls
+- **LlamaIndex**: Augments LLM apps with data integration (RAG workflows)
+- **Guidance** (Microsoft): Templating library that interleaves generation, prompting, and logical control
+- **OpenAI Evals**: Open-source library for evaluating task performance of language models
+
+---
+
+## Why This Matters for AI PMs
+
+Prompt engineering is a core lever for AI product teams:
+- **Quality control**: System prompts define product behavior and safety guardrails
+- **Cost optimization**: Efficient prompts reduce token usage and API costs
+- **Evaluation**: Understanding CoT/self-consistency helps design evals for LLM-powered features
+- **Agent design**: ReAct/Reflexion patterns are the building blocks of agentic products
+- Key interview question: "How would you improve the quality of LLM outputs?" — knowing these techniques is expected

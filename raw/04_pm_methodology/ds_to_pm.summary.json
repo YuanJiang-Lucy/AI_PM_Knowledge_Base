@@ -1,0 +1,51 @@
+{
+  "title": "Transitioning from Data Science to Product Management: Newsletter Q&A with Lex Roman",
+  "source_type": "article",
+  "summary": "This newsletter article addresses two key questions for product teams. The primary focus relevant to AI PM careers is on transitioning from Data Science to Product Management. The author emphasizes that internal transfer programs are 'THE BEST way' to break into PM, being the easiest, least risky, and most supportive path. The article acknowledges that DS-to-PM transitions typically involve moving down one level, which is normal when changing roles entirely. Data scientists bring strong hard skills (driving impact, prioritization, execution, strategy) but may lack PM soft skills (influence, product taste, team management without authority). The recommended approach includes: identifying skill gaps, working with decision-makers on a transition plan, and observing current PMs closely. The article also features extensive advice from growth designer Lex Roman on aligning cross-functional teams around metrics through four practices: defining metrics together, reviewing metrics together, prioritizing together, and reflecting on releases together. This collaborative approach helps keep designers and engineers engaged with business outcomes while respecting their domain expertise.",
+  "key_concepts": [
+    "Internal PM transfer programs",
+    "Data Science to PM transition",
+    "Hard skills vs soft skills in PM",
+    "Cross-functional team alignment",
+    "Metrics-driven product development",
+    "Growth Loops framework",
+    "HEART framework",
+    "North Star framework",
+    "Experimentation and measurement",
+    "Product analytics",
+    "Success criteria definition",
+    "Stakeholder influence",
+    "Product taste",
+    "Team management without authority",
+    "Quarterly goal setting",
+    "Data-driven prioritization"
+  ],
+  "category_hint": "careers",
+  "key_quotes": [
+    "If your goal is to break into Product Management, an internal transfer program is by far THE BEST way to do it. I previously wrote about the four most common paths into PM and without question this path is the easiest, the least risky, and provides you with the most support.",
+    "As a DS, you're probably strong at many of the hard skills (e.g. driving impact, prioritization, execution, strategy), but less experienced with the weird soft-skills of the PM role (e.g. influence, product taste, keeping a team you aren't managing happy and productive).",
+    "It's very normal to move down a level when making this transition. And it makes sense – you're doing a whole new job. However, normally you move down just one level.",
+    "Designers and engineers are most engaged when they are involved in goal setting and goal breakdown.",
+    "Everyone should be able to explain why they want to prioritize something, what evidence they have for impact and how success should be evaluated."
+  ],
+  "companies_mentioned": [
+    "Scott's Cheap Flights"
+  ],
+  "tags": [
+    "career_transition",
+    "data_science",
+    "product_management",
+    "internal_mobility",
+    "cross_functional_teams",
+    "metrics",
+    "growth_product",
+    "team_alignment",
+    "leveling",
+    "skill_development",
+    "experimentation",
+    "analytics",
+    "prioritization",
+    "stakeholder_management"
+  ],
+  "_source_file": "ds_to_pm.extracted.txt"
+}

@@ -1,0 +1,56 @@
+[Extracted from: lilianweng_llm_powered_agents.txt]
+[Original format: .txt]
+------------------------------------------------------------
+
+Source URL: https://lilianweng.github.io/posts/2023-06-23-agent/
+Author: Lilian Weng
+Date: June 23, 2023
+Topic: LLM Powered Autonomous Agents
+
+────────────────────────────────────────────────────────────────────────────────
+
+# LLM Powered Autonomous Agents
+
+## Overview
+
+This comprehensive article examines how large language models function as the core of autonomous agent systems. The piece explores three fundamental components: planning, memory, and tool use.
+
+## Core Architecture Components
+
+### Planning
+Agents break down complex tasks into manageable subgoals and employ self-reflection to learn from mistakes. Key techniques include:
+- Chain of Thought prompting: models are instructed to "think step by step"
+- Tree of Thoughts: explores multiple reasoning paths simultaneously
+- ReAct: integrates reasoning traces with environmental interaction/action execution
+
+### Memory
+The article maps human memory types to LLM capabilities:
+- Short-term memory: in-context learning within the model's context window
+- Long-term memory: external vector stores for information retrieval using Maximum Inner Product Search (MIPS) algorithms
+
+### Tool Use
+LLMs are augmented with external APIs and tools, enabling:
+- Access to current information beyond training data
+- Code execution capabilities
+- Domain-specific resources and integrations
+
+## Key Methodologies
+
+- **ReAct**: Combines reasoning traces with action execution — the model interleaves "Thought", "Action", and "Observation" steps
+- **Reflexion**: Implements dynamic memory and self-correction through verbal reinforcement learning
+- **Chain of Hindsight**: Trains models using feedback sequences
+- **Algorithm Distillation**: Encodes learning processes into policies
+
+## Practical Applications
+
+Real-world examples include:
+- ChemCrow for chemical research
+- Generative agents simulating human behavior in virtual environments (Stanford + Google research)
+- Proof-of-concept systems like AutoGPT and GPT-Engineer
+
+## Identified Challenges
+
+1. Finite context length restricting historical information retention
+2. Difficulties with long-term planning and task decomposition reliability
+3. Reliability issues with natural language interfaces for external tool calls
+4. Error accumulation across multi-step agent loops

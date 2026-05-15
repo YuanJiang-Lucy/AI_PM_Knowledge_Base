@@ -1,0 +1,80 @@
+[Extracted from: becoming_aipm.txt]
+[Original format: .txt]
+------------------------------------------------------------
+
+Becoming an AI PM | Aman Khan (Arize AI, ex-Spotify, Apple, Cruise)
+Aman Khan, Director of Product at Arize AI, shares tips on becoming an AI PM, excelling in product management, and avoiding common pitfalls in AI
+Nov 14, 2024
+
+
+
+Listen now on Apple, Spotify, and YouTube.
+
+Brought to you by:
+
+• Pendo—The only all-in-one product experience platform for any type of application
+• Vanta—Automate compliance. Simplify security
+• Paragon—Ship every SaaS integration your customers want
+
+—
+
+Aman Khan is Director of Product at Arize AI, an observability company for AI engineers at companies like Uber, Instacart, and Discord. Previously he was an AI Product Manager at Spotify on the ML Platform team, enabling hundreds of engineers to build and ship products across the company. He has also led and worked on products at Cruise, Zipline, and Apple. In our conversation, we discuss:
+
+What is an “AI product manager”?
+
+How to break into AI PM
+
+What separates top 5% AI PMs
+
+How to thrive as an individual-contributor PM
+
+Common pitfalls to avoid when building AI products
+
+The importance of energy and curiosity in product roles
+
+Much more
+
+
+
+
+Some takeaways:
+
+There are three main types of AI product managers:
+
+AI Platform PMs, who build tools for AI engineers
+
+AI Product PMs, who build products centered around AI
+
+AI-powered PMs, who use AI tools to enhance their work
+
+Practical ways PMs can use AI tools:
+
+Generate UI mockups and prototypes quickly
+
+Analyze customer feedback and transcripts at scale
+
+Create data visualizations and reports
+
+Draft product requirements documents and other artifacts
+
+Develop specific metrics for your AI initiatives, even if they don’t directly correlate to revenue right away. Track how many prototypes you create and how many ideas are generated from hackathons, and gather feedback on usability. This will help you gauge effectiveness and iterate on your approach.
+
+Just as Betty Crocker found success by letting users add eggs to their cake mix, your AI tools should foster a sense of ownership. Avoid full automation; instead, integrate features that allow users to actively participate in the experience.
+
+Top AI PMs stand out by:
+
+Focusing on solving customer problems rather than just implementing trendy AI features
+
+Thinking critically about the right interface for AI in their products (not always a chatbot)
+
+Balancing short-term deliverables with long-term exploration of new technologies
+
+To thrive as an individual-contributor PM:
+
+Bring high energy to your work, even when facing uncertainty
+
+Be comfortable with “wandering” to find new directions for your product
+
+Use AI tools to amplify your abilities and find signal through noise
+
+Maintain a sense of fun and curiosity in your work

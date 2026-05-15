@@ -1,0 +1,52 @@
+{
+  "title": "Prompt Engineering Guide: Techniques and Best Practices for LLMs",
+  "source_type": "article",
+  "summary": "Comprehensive guide to prompt engineering from DAIR.AI covering fundamental principles through advanced techniques for optimizing language model outputs. Begins with core design principles: start simple, use clear instructions, be specific, frame positively, and iterate empirically. Covers progression from zero-shot prompting (direct requests) to few-shot prompting (in-context learning with examples). Major focus on Chain-of-Thought (CoT) prompting, which improves complex reasoning by showing intermediate steps—standard CoT uses examples while Zero-Shot CoT simply adds 'Let's think step by step.' Advanced techniques include Self-Consistency (voting across multiple outputs), Tree of Thoughts (exploring multiple reasoning paths as search tree), ReAct pattern (alternating reasoning and tool-based actions), and Reflexion (agents learning from failures through memory). Discusses frameworks like LangChain for prompt chaining, LlamaIndex for RAG workflows, and Microsoft's Guidance for templating. Emphasizes critical importance for AI PMs: prompt engineering affects product quality, cost optimization, evaluation design, and agentic product architecture. Notes this is expected knowledge for PM interviews when discussing LLM output quality improvement.",
+  "key_concepts": [
+    "Prompt Engineering",
+    "Zero-Shot Prompting",
+    "Few-Shot Prompting",
+    "In-Context Learning",
+    "Chain-of-Thought (CoT)",
+    "Zero-Shot CoT",
+    "Auto-CoT",
+    "Self-Consistency",
+    "Tree of Thoughts (ToT)",
+    "ReAct Pattern",
+    "Reflexion",
+    "LangChain",
+    "LlamaIndex",
+    "RAG (Retrieval-Augmented Generation)",
+    "System Prompts",
+    "Token Optimization",
+    "Agentic Design",
+    "LLM Evaluation"
+  ],
+  "category_hint": "concepts",
+  "key_quotes": [
+    "Math accuracy improvement example: 18% → 57% on benchmark tasks using Chain-of-Thought prompting",
+    "Key interview question: 'How would you improve the quality of LLM outputs?' — knowing these techniques is expected",
+    "Prompt engineering is a core lever for AI product teams: Quality control, Cost optimization, Evaluation, Agent design",
+    "Self-Consistency: Boosts accuracy to ~74% on certain benchmarks vs. single-chain approaches",
+    "Zero-Shot CoT: Add 'Let's think step by step' — no examples needed"
+  ],
+  "companies_mentioned": [
+    "DAIR.AI",
+    "OpenAI",
+    "Microsoft"
+  ],
+  "tags": [
+    "prompt_engineering",
+    "LLM",
+    "chain_of_thought",
+    "few_shot_learning",
+    "reasoning",
+    "agentic_ai",
+    "tool_use",
+    "frameworks",
+    "quality_control",
+    "cost_optimization",
+    "interview_prep"
+  ],
+  "_source_file": "promptingguide_prompt_engineering.extracted.txt"
+}

@@ -1,0 +1,48 @@
+[Extracted from: huggingface_rag_ray.txt]
+[Original format: .txt]
+------------------------------------------------------------
+
+Source URL: https://huggingface.co/blog/ray-rag
+Author: Amog Kamsetty (Anyscale), published on Hugging Face Blog
+Date: February 10, 2021
+Topic: RAG — Retrieval Augmented Generation with Huggingface Transformers and Ray
+
+────────────────────────────────────────────────────────────────────────────────
+
+# Retrieval Augmented Generation with Huggingface Transformers and Ray
+
+## What is Retrieval Augmented Generation (RAG)?
+
+Recently, Huggingface partnered with Facebook AI to introduce the RAG model as part of its Transformers library.
+
+RAG acts just like any other seq2seq model. However, RAG has an intermediate component that retrieves contextual documents from an external knowledge base (like a Wikipedia text corpus). These documents are then used in conjunction with the input sequence and passed into the underlying seq2seq generator.
+
+This information retrieval step allows RAG to make use of multiple sources of knowledge -- those that are baked into the model parameters and the information that is contained in the contextual passages, allowing it to outperform other state-of-the-art models in tasks like question answering.
+
+## Scaling up fine-tuning
+
+This retrieval of contextual documents is crucial for RAG's state-of-the-art results but introduces an extra layer of complexity. When scaling up the training process via a data-parallel training routine, a naive implementation of the document lookup can become a bottleneck for training. Further, the document index used in the retrieval component is often quite large, making it infeasible for each training worker to load its own replicated copy of the index.
+
+The previous implementation of RAG fine-tuning leveraged the torch.distributed communication package for the document retrieval portion. However, this implementation sometimes proved to be inflexible and limited in scalability.
+
+Instead, a framework-agnostic and a more flexible implementation for ad-hoc concurrent programming is required. Ray fits the bill perfectly. Ray is a simple, yet powerful Python library for general-purpose distributed and parallel programming. Using Ray for distributed document retrieval, we achieved a 2x speedup per retrieval call compared to torch.distributed, and overall better fine-tuning scalability.
+
+## Ray for Document Retrieval
+
+The main drawback of the torch.distributed implementation for document retrieval was that it latched onto the same process group used for training and only the rank 0 training worker loaded the index into memory.
+
+Limitations of the previous approach:
+1. Synchronization bottleneck: The rank 0 worker had to receive the inputs from all workers, perform the index query, and then send the results back to the other workers.
+2. PyTorch specific: The document retrieval process group had to latch onto the existing process group used for training.
+
+With Ray's stateful actor abstractions, multiple processes that are separate from the training processes are used to load the index and handle the retrieval queries.
+
+## Performance Comparison
+
+| Configuration | 2 GPU | 3 GPU | 4 GPU |
+|---|---|---|---|
+| torch.distributed | 2.12 sec/retrieval | 2.62 sec/retrieve | 3.438 sec/retrieve |
+| Ray 2 retrieval processes | 1.49 sec/retrieve | 1.539 sec/retrieve | 2.029 sec/retrieve |
+| Ray 4 retrieval processes | 1.145 sec/retrieve | 1.484 sec/retrieve | 1.66 sec/retrieve |
+
+Using multiple retrieval processes improves performance, especially as we scale training to multiple GPUs.

@@ -1,0 +1,52 @@
+{
+  "title": "InstructGPT: Training Language Models to Follow Instructions with Human Feedback (RLHF)",
+  "source_type": "paper",
+  "summary": "This landmark OpenAI paper from March 2022 introduces InstructGPT, the model that became the foundation for ChatGPT. The core insight is that simply scaling language models larger doesn't guarantee alignment with user intent—models can be unhelpful, untruthful, or harmful despite technical capability. The solution is Reinforcement Learning from Human Feedback (RLHF), a three-step process: (1) Supervised Fine-Tuning where human labelers write ideal responses to create training data, (2) Reward Model Training where labelers rank multiple outputs to teach the model what 'good' looks like, and (3) Reinforcement Learning using Proximal Policy Optimization (PPO) with KL divergence penalties to prevent reward hacking. The remarkable result: a 1.3 billion parameter InstructGPT model outperformed the 175 billion parameter GPT-3 on human preference evaluations 85% of the time, with improvements in truthfulness and reductions in toxic outputs—all achieved with only ~13k training examples. This technique transformed erratic language models into helpful assistants and is now used by every major LLM (Claude, GPT-4, Gemini). For AI PMs, this paper explains the fundamental alignment technology behind modern AI products and highlights critical design tradeoffs around sycophancy, reward hacking, and balancing helpfulness with safety.",
+  "key_concepts": [
+    "RLHF",
+    "Reinforcement Learning from Human Feedback",
+    "InstructGPT",
+    "alignment",
+    "Supervised Fine-Tuning",
+    "SFT",
+    "Reward Model",
+    "Proximal Policy Optimization",
+    "PPO",
+    "KL divergence",
+    "reward hacking",
+    "human preference evaluation",
+    "model alignment",
+    "fine-tuning",
+    "human labeling",
+    "truthfulness",
+    "toxicity reduction",
+    "sycophancy",
+    "GPT-3",
+    "ChatGPT",
+    "distribution collapse"
+  ],
+  "category_hint": "concepts",
+  "key_quotes": [
+    "A 1.3 billion parameter InstructGPT model outperforms the 175 billion parameter GPT-3 on human preference evaluations",
+    "InstructGPT outputs preferred over GPT-3 outputs by labelers 85% of the time",
+    "RLHF can be done with relatively limited labeled data (~13k training examples)",
+    "Simply scaling up language models doesn't guarantee better alignment with user intent",
+    "This is why ChatGPT 'feels different' from raw GPT-3"
+  ],
+  "companies_mentioned": [
+    "OpenAI"
+  ],
+  "tags": [
+    "RLHF",
+    "alignment",
+    "InstructGPT",
+    "ChatGPT",
+    "model_training",
+    "human_feedback",
+    "foundational_paper",
+    "safety",
+    "reinforcement_learning",
+    "GPT-3"
+  ],
+  "_source_file": "arxiv_instructgpt_rlhf.extracted.txt"
+}

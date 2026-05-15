@@ -1,0 +1,49 @@
+[Extracted from: arxiv_instructgpt_rlhf.txt]
+[Original format: .txt]
+------------------------------------------------------------
+
+Source URL: https://arxiv.org/abs/2203.02155
+Authors: Long Ouyang, Jeff Wu, Xu Jiang, Diogo Almeida, Carroll Wainwright, Pamela Mishkin, Chong Zhang, Sandhini Agarwal, et al. (OpenAI)
+Date: March 4, 2022
+Topic: InstructGPT — Training language models to follow instructions with human feedback (RLHF)
+
+────────────────────────────────────────────────────────────────────────────────
+
+# Training Language Models to Follow Instructions with Human Feedback (InstructGPT)
+
+## Abstract
+
+The researchers address a critical alignment challenge: simply scaling up language models doesn't guarantee better alignment with user intent. A large LLM trained on next-token prediction may be "unhelpful, untruthful, or harmful" even when very capable.
+
+Their solution: fine-tune GPT-3 using human feedback (RLHF).
+
+Key result: A 1.3 billion parameter InstructGPT model outperforms the 175 billion parameter GPT-3 on human preference evaluations.
+
+## The RLHF Process (3 Steps)
+
+### Step 1: Supervised Fine-Tuning (SFT)
+- Collect demonstration data: human labelers write ideal responses to prompts
+- Fine-tune GPT-3 on this dataset
+- Result: model that produces responses in the desired format/style
+
+### Step 2: Reward Model Training
+- Collect comparison data: labelers rank multiple model outputs for the same prompt
+- Train a reward model to predict human preference score
+- The reward model learns what "good responses" look like
+
+### Step 3: Reinforcement Learning (PPO)
+- Use the reward model as a scoring function
+- Optimize the SFT model via Proximal Policy Optimization (PPO)
+- Add KL divergence penalty to prevent reward hacking / distribution collapse
+- Result: InstructGPT — the model that became the basis for ChatGPT
+
+## Key Findings
+
+- InstructGPT outputs preferred over GPT-3 outputs by labelers (85% of the time)
+- "Improvements in truthfulness and reductions in toxic output generation"
+- 1.3B InstructGPT > 175B GPT-3 by human preference
+- RLHF can be done with relatively limited labeled data (~13k training examples)
+
+## Why This Matters for AI PMs
+
+This is why ChatGPT "feels different" from raw GPT-3. RLHF is the alignment technique that transforms a capable but erratic language model into a helpful assistant. Every major model (Claude, GPT-4, Gemini) uses variants of this approach. The tradeoffs (sycophancy, reward hacking, helpfulness vs. safety) are core PM design decisions.

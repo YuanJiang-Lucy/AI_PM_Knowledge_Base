@@ -1,0 +1,53 @@
+[Extracted from: lilianweng_transformer_family_v2.txt]
+[Original format: .txt]
+------------------------------------------------------------
+
+Source URL: https://lilianweng.github.io/posts/2023-01-27-the-transformer-family-v2/
+Author: Lilian Weng
+Date: January 27, 2023
+Topic: The Transformer Family Version 2.0 — architecture improvements survey
+
+────────────────────────────────────────────────────────────────────────────────
+
+# The Transformer Family Version 2.0
+
+This comprehensive article surveys transformer architecture improvements since the original "Attention Is All You Need" paper (2017).
+
+## Core Attention Mechanism
+
+Transformers use "scaled dot-product attention" where:
+- Output is a weighted sum of value vectors
+- Weight assigned to each value slot is determined by the dot-product of the query with the corresponding key
+- Scaled by sqrt(d_k) to avoid vanishing gradients
+
+## Major Architecture Improvements
+
+### Positional Encoding Methods
+- **Sinusoidal encoding**: uses trigonometric functions at different wavelengths (original paper)
+- **Learned encodings**: assign trainable vectors per position
+- **Relative position encoding**: focuses on position offsets rather than absolute positions
+- **Rotary Position Embedding (RoPE)**: uses rotation matrices; particularly effective for length extrapolation; used in LLaMA, GPT-NeoX
+
+### Extended Context Handling
+- **Transformer-XL**: reuses hidden states across segments to extend attention span
+- **Compressive Transformer**: adds memory compression for longer sequences
+- **External memory approaches** (k-NN, SPALM): augment models with retrieval mechanisms
+
+### Efficient Attention Mechanisms (addressing O(n²) complexity)
+- **Sparse patterns** (local, strided, combined global-local): reduce quadratic complexity
+- **Reformer**: uses locality-sensitive hashing (LSH) to find relevant keys efficiently
+- **Linformer**: low-rank approximation of attention matrix
+- **Performers**: kernel-based linear attention approximation
+- **Blockwise attention**: partitions the attention matrix into sparse blocks
+
+### Adaptive Computation
+- Adaptive attention spans allow different attention heads to focus on different distances
+- Depth-adaptive transformers exit early for easier tokens (reduces compute)
+
+### Reinforcement Learning with Transformers
+- **Gated Transformer-XL**: stabilizes training with modified residuals
+- **Decision Transformer**: reformulates RL as conditional sequence modeling
+
+## Key Insight for PMs
+
+The evolution from O(n²) to O(n log n) or O(n) attention complexity directly enables longer context windows — from 4k tokens (GPT-3) to 200k (Claude) to 1M (Gemini). Each architectural improvement in this paper is behind real product capabilities.

@@ -1,0 +1,133 @@
+\documentclass[11pt]{article}
+\usepackage[top=0.9in, bottom=0.9in, left=1in, right=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{parskip}
+\usepackage{dirtree}
+\usepackage{caption}
+\usepackage{multicol}
+
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{0pt}
+\linespread{0.95}
+
+\titleformat{\section}{\normalsize\bfseries\uppercase}{}{0em}{}[\vspace{-4pt}\rule{\linewidth}{0.4pt}\vspace{2pt}]
+\titlespacing{\section}{0pt}{10pt}{4pt}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0em}{}
+\titlespacing{\subsection}{0pt}{6pt}{2pt}
+
+\setlist[itemize]{noitemsep, topsep=1pt, leftmargin=1.2em}
+
+\hypersetup{colorlinks=true, urlcolor=blue, linkcolor=black}
+
+\begin{document}
+
+\begin{center}
+  {\large\textbf{LLM-Powered Personal Knowledge Base}} \\[4pt]
+  {\normalsize INDENG 231 --- Project 2 \quad|\quad Yuan Jiang \quad|\quad May 2026}
+\end{center}
+
+\vspace{2pt}
+
+%% ─────────────────────────────────────────────
+\section{What I Built}
+
+I built an LLM-powered personal knowledge base for AI Product Management interview preparation, inspired by Andrej Karpathy's personal wiki workflow. The system has three parts: a \textbf{compilation engine} that turns raw documents into a structured wiki, a \textbf{Q\&A interface} for querying it, and an \textbf{audit layer} that checks wiki quality.
+
+\subsection*{System Structure}
+
+The system has five Python scripts, all sharing a \texttt{llm.py} adapter that calls Anthropic Claude (\texttt{claude-sonnet-4-5}) with automatic retry on network failures:
+
+\begin{itemize}
+  \item \textbf{collect.py} --- Given a URL, fetches the page, strips boilerplate, and saves the text as a \texttt{.txt} file in \texttt{raw/}.
+  \item \textbf{extract.py} --- Reads each file in \texttt{raw/} and extracts plain text: \texttt{pypdf} for PDFs, \texttt{python-docx} for Word files, Claude Vision for images. Output is saved as \texttt{.extracted.txt} next to the original.
+  \item \textbf{build\_wiki.py} --- The core engine. \textit{Pass 1} asks Claude to summarize each source into a cached \texttt{.summary.json}. \textit{Pass 2a} sends all summaries at once so Claude can identify 30--40 concepts that span multiple sources. \textit{Pass 2b} writes one Markdown wiki article per concept, drawing on the relevant source texts and linking related articles via \texttt{[[WikiLinks]]}. \textit{Pass 3} builds \texttt{wiki/index.md}.
+  \item \textbf{ask.py} --- Answers a question by loading the most relevant wiki articles as context and calling Claude. Responses include \texttt{[[WikiLink]]} citations. Supports single-query and interactive modes; answers are optionally saved to \texttt{wiki/outputs/}.
+  \item \textbf{lint.py} --- Sends the full wiki to Claude and gets back a health report: an overall score (0--100), missing topics, broken links, thin articles, and duplicates.
+\end{itemize}
+
+\subsection*{Usage}
+
+\begin{itemize}
+  \item \textbf{Build:} \texttt{python scripts/build\_wiki.py -{}-all} \quad (full pipeline, resumable)
+  \item \textbf{Query:} \texttt{python scripts/ask.py "question" -{}-save}
+  \item \textbf{Audit:} \texttt{python scripts/lint.py}
+\end{itemize}
+
+%% ─────────────────────────────────────────────
+\section{Knowledge Topic: AI PM Career Preparation}
+
+The knowledge base is built around \textbf{AI Product Management interview preparation} for a graduate student recruiting at US and China tech companies. \textbf{22 raw source files} across 5 categories were compiled into \textbf{72 wiki articles}.
+
+\begin{multicols}{2}
+\small\raggedright
+\textbf{raw/ (22 source files)}
+
+\dirtree{%
+.1 raw/.
+.2 01\_job\_descriptions/ \DTcomment{1 PDF}.
+.2 02\_ai\_concepts/ \DTcomment{7 files}.
+.2 03\_product\_cases/ \DTcomment{6 files}.
+.2 04\_pm\_methodology/ \DTcomment{5 files}.
+.2 05\_interview\_questions/ \DTcomment{3 files}.
+}
+
+\vspace{4pt}
+Sources include the Transformer and InstructGPT papers, Lilian Weng's agent survey, the a16z GenAI consumer report, product teardowns of ChatGPT, Cursor, Perplexity, and Humane AI Pin, plus US/China PM interview question banks.
+
+\columnbreak
+
+\textbf{wiki/ (72 articles)}
+
+\dirtree{%
+.1 wiki/.
+.2 concepts/ \DTcomment{38 articles}.
+.2 products/ \DTcomment{11 articles}.
+.2 methods/ \DTcomment{14 articles}.
+.2 careers/ \DTcomment{4 articles}.
+.2 interview/ \DTcomment{5 articles}.
+.2 index.md.
+}
+
+\vspace{4pt}
+Topics cover transformer architecture, RLHF, RAG, and LLM agents on the technical side, and CIRCLES, North Star metrics, and STAR/SPSIL behavioral frameworks on the interview side.
+
+\end{multicols}
+
+%% ─────────────────────────────────────────────
+\section{What Worked}
+
+\textbf{Cross-source synthesis.} Summarizing all sources first, then identifying concepts across the full corpus, produced articles that drew from multiple inputs at once. For example, \texttt{rlhf.md} combined the InstructGPT paper, job description skill requirements, and interview question banks into one article. A per-document approach would have produced three separate, unconnected entries instead.
+
+\textbf{Q\&A quality.} Figure~\ref{fig:qa} shows a sample query. The system found the right articles via keyword scoring and generated a structured answer with three RLHF tradeoffs, each paired with a concrete ``Product decision'' takeaway. The \texttt{[[WikiLinks]]} in the response correctly point to the source articles used.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=\linewidth]{qa_screenshot.png}
+  \caption{Q\&A output for an RLHF tradeoff question. Sources are cited inline via \texttt{[[WikiLinks]]}.}
+  \label{fig:qa}
+\end{figure}
+
+\textbf{LLM-as-judge audit.} \texttt{lint.py} returned a \textbf{78/100} health score and flagged 6 near-duplicate article pairs, 8 missing cross-links, and 5 thin articles --- all without any manual review of the 72-article corpus.
+
+\textbf{Resilient compilation.} Because summaries and finished articles are cached on disk, network failures during the 38+ sequential API calls could be recovered from by simply re-running the script --- it skips everything already done.
+
+%% ─────────────────────────────────────────────
+\section{What I Would Further Improve}
+
+\textbf{Deduplication.} When the build pipeline was re-run after a failure, it sometimes created near-duplicate articles under slightly different names (e.g., \texttt{context\_window.md} and \texttt{context\_windows.md}). A fuzzy-match check against existing article slugs before writing would stop this from happening.
+
+\textbf{Semantic retrieval.} \texttt{ask.py} currently finds relevant articles by counting keyword overlaps. This works well for direct questions but misses semantic matches --- for example, a question about ``alignment'' may not surface \texttt{rlhf.md} if the word does not appear verbatim. Switching to embedding-based retrieval would fix this.
+
+\textbf{Personal experience as raw source.} All current sources are external materials. Adding personal work experience, internship projects, and past PM decisions into \texttt{raw/} would let the system generate interview answers grounded in real personal examples --- much more useful than generic framework-based responses.
+
+\textbf{Incremental updates.} Adding any new source today re-runs concept identification across all 22 sources. A smarter pipeline would only process the new file and merge its concepts into the existing map, making it practical to keep the knowledge base up to date over time.
+
+\end{document}

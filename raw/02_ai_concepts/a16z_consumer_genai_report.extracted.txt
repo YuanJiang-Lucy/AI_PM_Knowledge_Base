@@ -1,0 +1,86 @@
+[Extracted from: a16z_consumer_genai_report.txt]
+[Original format: .txt]
+------------------------------------------------------------
+
+Source URL: https://a16z.com/how-are-consumers-using-generative-ai/
+Author: Olivia Moore (Andreessen Horowitz)
+Date: September 13, 2023
+Topic: How Are Consumers Using Generative AI — Top 50 GenAI web products analysis
+
+────────────────────────────────────────────────────────────────────────────────
+
+# How Are Consumers Using Generative AI?
+
+## Methodology
+
+Researchers analyzed SimilarWeb traffic data from June 2023, ranking the top 50 generative AI web products by monthly visits. Mobile app data from Sensor Tower was incorporated for companies with app availability.
+
+## Six Key Takeaways
+
+### 1. Most Leading Products Built from Ground Up Around Generative AI
+
+- 80% of products on the top 50 list are newly created websites (not incumbents)
+- Only 5 products originated from or were acquired by established tech companies: Bard (Google), Poe (Quora), QuillBot (Course Hero), Pixlr (123RF), Clipchamp (Microsoft)
+- 48% of remaining companies are completely bootstrapped with no external funding
+- Another 15% have raised over $50 million
+
+**Tech Stack Differences:**
+- Training proprietary models costs millions
+- Top 10 products: 50% built on proprietary models, 40% fine-tuned existing models, 10% wrapper products
+- Funding averages: proprietary models ($98M), fine-tuned models ($20M), wrappers ($9M)
+
+### 2. ChatGPT Maintains Massive Lead
+
+- ChatGPT = 60% of total traffic across the top 50 list
+- Estimated 1.6 billion monthly visits and 200 million monthly users (June 2023)
+- Ranks as the 24th most visited website globally
+- CharacterAI emerged as #2 with ~21% of ChatGPT's scale
+- CharacterAI shows strong mobile performance with DAU rivaling ChatGPT; better retention metrics on mobile
+
+### 3. LLM Assistants Dominant; Companionship and Creative Tools Rising
+
+**Traffic Distribution by Category:**
+- General LLM chatbots: 68% of total traffic (ChatGPT, Google Bard, Quora Poe)
+- Emerging growth: AI companions (CharacterAI), content generation (Midjourney, ElevenLabs)
+
+**Content Generation Breakdown:**
+- Image generation: 41% of traffic
+- Prosumer writing tools: 26%
+- Video generation: 8%
+
+**Model Hubs:**
+- Civitai and Hugging Face rank in top 10; actual usage underrepresented since local model downloads aren't tracked
+
+### 4. Early Winners Emerged; Most Categories Remain Open
+
+- Traffic gap between #1 and #2 players less than 2x in most categories — still contestable
+- Products growing 50% average monthly over six months
+- Purpose-built products for specific use cases growing alongside generalist tools
+- Example: Midjourney dominates broadly, Leonardo targets gaming assets specifically — both grew
+
+### 5. Organic User Acquisition Dominates; Consumers Willing to Pay
+
+- Majority of top 50 companies use no paid marketing
+- Free traffic derives from X (Twitter), Reddit, Discord, email, word-of-mouth
+- Bottom quartile GenAI products: 2% paid traffic vs. 70% for non-AI subscription companies
+- 90% of top 50 companies already monetizing via subscriptions
+- Average product charges $21/month = $252/year (vs. <$70/year for pre-AI apps like Calm, Duolingo)
+
+### 6. Mobile Apps Still Emerging as GenAI Platform
+
+- Only 15 of top 50 companies have live mobile apps
+- Almost all receive less than 10% traffic from app vs. web
+- Notable exceptions: PhotoRoom (88% app traffic), CharacterAI (46%), Speechify (20%)
+- Average consumers spend ~36 more minutes/day on mobile vs. desktop
+- Expectation: mobile-first GenAI products will emerge as technology matures
+
+## Key Statistics
+
+- 80% of top 50 products created within past year
+- ChatGPT: 1.6B monthly visits, 200M monthly users
+- CharacterAI: ~21% of ChatGPT traffic scale
+- 68% of consumer traffic → LLM assistants
+- 41% of content generation traffic → image creation
+- 90% of products monetizing via subscriptions
+- $252 average annual revenue per paying user
+- GenAI willingness-to-pay significantly exceeds pre-AI consumer app pricing

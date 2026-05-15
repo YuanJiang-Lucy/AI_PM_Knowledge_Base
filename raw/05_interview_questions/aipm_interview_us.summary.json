@@ -1,0 +1,60 @@
+{
+  "title": "AI Product Manager Interview Questions and Preparation Guide",
+  "source_type": "article",
+  "summary": "This comprehensive guide prepared by Kannika Peña and PM coaches from Amazon, Microsoft, eBay, and Meta covers AI Product Manager interview preparation. The guide categorizes interview questions into four types: behavioral (testing problem-solving, communication, ethics), product fundamentals (user empathy, strategic thinking), AI product sense (designing AI features, evaluating outputs), and technical AI/ML knowledge (models, RAG, RLHF, LLMs). Key distinctions between AI PMs and traditional PMs include managing probabilistic vs deterministic systems, monitoring model performance metrics alongside business KPIs, and collaborating closely with ML scientists. Essential AI PM skills include technical literacy (understanding neural networks, LLMs, fine-tuning, RAG), comfort with ambiguity and continuous learning, AI ethics awareness, and cross-functional collaboration. The guide emphasizes that AI PM candidates must demonstrate strong product fundamentals first, then layer on AI-specific knowledge. Companies like Meta are incorporating 'AI product sense' questions even in standard PM interviews for domain-specific roles. The preparation approach involves mastering product fundamentals, building baseline AI/ML knowledge through resources like Google's ML courses, staying current with AI trends, and practicing with frameworks for product design, improvement, and strategy questions.",
+  "key_concepts": [
+    "AI Product Manager",
+    "Neural Networks (NN)",
+    "Large Language Models (LLM)",
+    "RAG (Retrieval-Augmented Generation)",
+    "RLHF (Reinforcement Learning from Human Feedback)",
+    "DPO (Direct Preference Optimization)",
+    "Generative AI",
+    "Product sense",
+    "Model performance metrics",
+    "Probabilistic systems",
+    "Deterministic software",
+    "A/B testing",
+    "Fine-tuning",
+    "Prompt evaluation",
+    "AI ethics",
+    "System design",
+    "ML models",
+    "Rule-based infrastructure",
+    "Model selection criteria",
+    "Cross-functional collaboration",
+    "User empathy",
+    "Strategic segmentation",
+    "KPIs",
+    "Product fundamentals"
+  ],
+  "category_hint": "interview",
+  "key_quotes": [
+    "AI PMs work with probabilistic systems that continuously learn and evolve, requiring adaptability and ability to manage ambiguity",
+    "AI PMs need to monitor solution efficiency in terms of model performance metrics in addition to traditional business KPIs",
+    "AI PM candidates must demonstrate strong product fundamentals first, then layer on AI-specific knowledge",
+    "At Meta, AI product sense questions have increasingly appeared in the interview loop, testing collaboration with AI products and ability to critically evaluate outputs",
+    "Essential AI PM skills: technical literacy (understanding neural networks, LLMs, fine-tuning, RAG), comfort with ambiguity, AI ethics awareness, cross-functional collaboration"
+  ],
+  "companies_mentioned": [
+    "Amazon",
+    "Microsoft",
+    "Meta",
+    "eBay",
+    "Google",
+    "OpenAI"
+  ],
+  "tags": [
+    "interview_prep",
+    "behavioral_questions",
+    "technical_questions",
+    "product_sense",
+    "AI_ethics",
+    "ML_knowledge",
+    "GenAI",
+    "career_preparation",
+    "skill_requirements",
+    "FAANG"
+  ],
+  "_source_file": "aipm_interview_us.extracted.txt"
+}
